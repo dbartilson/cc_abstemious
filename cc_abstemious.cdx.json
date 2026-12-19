@@ -2,9 +2,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.3",
   "version": 1,
-  "serialNumber": "urn:uuid:2adbfb18-81cc-4055-a39f-fca07bb11e08",
+  "serialNumber": "urn:uuid:4907213e-d932-4c4a-8a8c-7ca890a509ab",
   "metadata": {
-    "timestamp": "2026-07-04T13:31:48.431237125Z",
+    "timestamp": "2026-12-19T18:50:39.337013623Z",
     "tools": [
       {
         "vendor": "CycloneDX",
@@ -14,25 +14,25 @@
     ],
     "component": {
       "type": "application",
-      "bom-ref": "path+file:///home/daniel/repos/cc_abstemious#1.4.6",
+      "bom-ref": "path+file:///home/daniel/repos/cc_abstemious#1.4.7",
       "name": "cc_abstemious",
-      "version": "1.4.6",
+      "version": "1.4.7",
       "scope": "required",
-      "purl": "pkg:cargo/cc_abstemious@1.4.6?download_url=file://.",
+      "purl": "pkg:cargo/cc_abstemious@1.4.7?download_url=file://.",
       "components": [
         {
           "type": "library",
-          "bom-ref": "path+file:///home/daniel/repos/cc_abstemious#1.4.6 bin-target-0",
+          "bom-ref": "path+file:///home/daniel/repos/cc_abstemious#1.4.7 bin-target-0",
           "name": "cc_abstemious",
-          "version": "1.4.6",
-          "purl": "pkg:cargo/cc_abstemious@1.4.6?download_url=file://.#src/lib.rs"
+          "version": "1.4.7",
+          "purl": "pkg:cargo/cc_abstemious@1.4.7?download_url=file://.#src/lib.rs"
         },
         {
           "type": "application",
-          "bom-ref": "path+file:///home/daniel/repos/cc_abstemious#1.4.6 bin-target-1",
+          "bom-ref": "path+file:///home/daniel/repos/cc_abstemious#1.4.7 bin-target-1",
           "name": "cc_abstemious",
-          "version": "1.4.6",
-          "purl": "pkg:cargo/cc_abstemious@1.4.6?download_url=file://.#src/main.rs"
+          "version": "1.4.7",
+          "purl": "pkg:cargo/cc_abstemious@1.4.7?download_url=file://.#src/main.rs"
         }
       ]
     },
@@ -64,6 +64,41 @@
         }
       ],
       "purl": "pkg:cargo/approx@0.5.1",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/approx"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/brendanzab/approx"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/brendanzab/approx"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#approx@0.7.0",
+      "author": "Brendan Zabarauskas <bjzaba@yahoo.com.au>",
+      "name": "approx",
+      "version": "0.7.0",
+      "description": "Approximate floating point equality comparisons and assertions.",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "b26ef1abb587d09002f7f3167b3fffc877cbcbb4639fb6c1a701579b4510757a"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "purl": "pkg:cargo/approx@0.7.0",
       "externalReferences": [
         {
           "type": "documentation",
@@ -672,16 +707,16 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#log@0.4.33",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#log@0.4.35",
       "author": "The Rust Project Developers",
       "name": "log",
-      "version": "0.4.33",
+      "version": "0.4.35",
       "description": "A lightweight logging facade for Rust ",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0ceec5bc11778974d1bcb055b18002eba7f4b3518b6a0081b3af5f21666da9ad"
+          "content": "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
         }
       ],
       "licenses": [
@@ -689,7 +724,7 @@
           "expression": "MIT OR Apache-2.0"
         }
       ],
-      "purl": "pkg:cargo/log@0.4.33",
+      "purl": "pkg:cargo/log@0.4.35",
       "externalReferences": [
         {
           "type": "documentation",
@@ -1068,6 +1103,37 @@
     },
     {
       "type": "library",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#paste@1.0.15",
+      "author": "David Tolnay <dtolnay@gmail.com>",
+      "name": "paste",
+      "version": "1.0.15",
+      "description": "Macros for all your token pasting needs",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "57c0d7b74b563b49d38dae00a0c37d4d6de9b432382b2892f0574ddcae73fd0a"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT OR Apache-2.0"
+        }
+      ],
+      "purl": "pkg:cargo/paste@1.0.15",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/paste"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/dtolnay/paste"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#powerfmt@0.2.0",
       "author": "Jacob Pratt <jacob@jhpratt.dev>",
       "name": "powerfmt",
@@ -1157,16 +1223,16 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#rand@0.10.2",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#rand@0.10.5",
       "author": "The Rand Project Developers, The Rust Project Developers",
       "name": "rand",
-      "version": "0.10.2",
+      "version": "0.10.5",
       "description": "Random number generators and other randomness functionality. ",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "c7f5fa3a058cd35567ef9bfa5e75732bee0f9e4c55fa90477bef2dfcdbc4be80"
+          "content": "c3c39e495a89562f371647a166266ac5e2e5e1734a9961edbf41222eab2697d7"
         }
       ],
       "licenses": [
@@ -1174,7 +1240,7 @@
           "expression": "MIT OR Apache-2.0"
         }
       ],
-      "purl": "pkg:cargo/rand@0.10.2",
+      "purl": "pkg:cargo/rand@0.10.5",
       "externalReferences": [
         {
           "type": "documentation",
@@ -1442,16 +1508,16 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#schemars@1.2.1",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#schemars@1.2.3",
       "author": "Graham Esau <gesau@hotmail.co.uk>",
       "name": "schemars",
-      "version": "1.2.1",
+      "version": "1.2.3",
       "description": "Generate JSON Schemas from Rust code",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a2b42f36aa1cd011945615b92222f6bf73c599a102a300334cd7f8dbeec726cc"
+          "content": "ab508826f74a77ca9d5aba6ff19b522583ee3eaf28a19384ff3d0e5835fadf6e"
         }
       ],
       "licenses": [
@@ -1459,7 +1525,7 @@
           "expression": "MIT"
         }
       ],
-      "purl": "pkg:cargo/schemars@1.2.1",
+      "purl": "pkg:cargo/schemars@1.2.3",
       "externalReferences": [
         {
           "type": "website",
@@ -1473,16 +1539,16 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#schemars_derive@1.2.1",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#schemars_derive@1.2.3",
       "author": "Graham Esau <gesau@hotmail.co.uk>",
       "name": "schemars_derive",
-      "version": "1.2.1",
+      "version": "1.2.3",
       "description": "Macros for #[derive(JsonSchema)], for use with schemars",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "7d115b50f4aaeea07e79c1912f645c7513d81715d0420f8bc77a18c6260b307f"
+          "content": "e1c3a92094fa7d61aa124645844facb6b554dfc797136d0f5fd1f890e2bffc69"
         }
       ],
       "licenses": [
@@ -1490,7 +1556,7 @@
           "expression": "MIT"
         }
       ],
-      "purl": "pkg:cargo/schemars_derive@1.2.1",
+      "purl": "pkg:cargo/schemars_derive@1.2.3",
       "externalReferences": [
         {
           "type": "website",
@@ -1504,16 +1570,16 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230",
       "author": "Erick Tryzelaar <erick.tryzelaar@gmail.com>, David Tolnay <dtolnay@gmail.com>",
       "name": "serde",
-      "version": "1.0.228",
+      "version": "1.0.230",
       "description": "A generic serialization/deserialization framework",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "9a8e94ea7f378bd32cbbd37198a4a91436180c5bb472411e48b5ec2e2124ae9e"
+          "content": "8437a8b4601ee770ce0c773480d21c760ee62f8fd64acfa662c4ab70a984f7a9"
         }
       ],
       "licenses": [
@@ -1521,7 +1587,7 @@
           "expression": "MIT OR Apache-2.0"
         }
       ],
-      "purl": "pkg:cargo/serde@1.0.228",
+      "purl": "pkg:cargo/serde@1.0.230",
       "externalReferences": [
         {
           "type": "documentation",
@@ -1539,16 +1605,16 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.230",
       "author": "Erick Tryzelaar <erick.tryzelaar@gmail.com>, David Tolnay <dtolnay@gmail.com>",
       "name": "serde_core",
-      "version": "1.0.228",
+      "version": "1.0.230",
       "description": "Serde traits only, with no support for derive -- use the `serde` crate instead",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "41d385c7d4ca58e59fc732af25c3983b67ac852c1a25000afe1175de458b67ad"
+          "content": "10d1b8f4d9b0d838d1d99669695e4f1624eee663c864b8082bf19e9ee97d9d28"
         }
       ],
       "licenses": [
@@ -1556,7 +1622,7 @@
           "expression": "MIT OR Apache-2.0"
         }
       ],
-      "purl": "pkg:cargo/serde_core@1.0.228",
+      "purl": "pkg:cargo/serde_core@1.0.230",
       "externalReferences": [
         {
           "type": "documentation",
@@ -1574,16 +1640,16 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.228",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.230",
       "author": "Erick Tryzelaar <erick.tryzelaar@gmail.com>, David Tolnay <dtolnay@gmail.com>",
       "name": "serde_derive",
-      "version": "1.0.228",
+      "version": "1.0.230",
       "description": "Macros 1.1 implementation of #[derive(Serialize, Deserialize)]",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "d540f220d3187173da220f885ab66608367b6574e925011a9353e4badda91d79"
+          "content": "b0ae7ca74a3d1f19b1f0505dd53c9be96d8f4b54175516764124da7422cfb85e"
         }
       ],
       "licenses": [
@@ -1591,7 +1657,7 @@
           "expression": "MIT OR Apache-2.0"
         }
       ],
-      "purl": "pkg:cargo/serde_derive@1.0.228",
+      "purl": "pkg:cargo/serde_derive@1.0.230",
       "externalReferences": [
         {
           "type": "documentation",
@@ -1609,16 +1675,16 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_derive_internals@0.29.1",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_derive_internals@0.30.0",
       "author": "Erick Tryzelaar <erick.tryzelaar@gmail.com>, David Tolnay <dtolnay@gmail.com>",
       "name": "serde_derive_internals",
-      "version": "0.29.1",
+      "version": "0.30.0",
       "description": "AST representation used by Serde derive macros. Unstable.",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "18d26a20a969b9e3fdf2fc2d9f21eda6c40e2de84c9408bb5d3b05d499aae711"
+          "content": "f852137cce035d6a4df67ccce505ff6b3e9fd3a10e3e52b24dc71e650bb1a9bd"
         }
       ],
       "licenses": [
@@ -1626,7 +1692,7 @@
           "expression": "MIT OR Apache-2.0"
         }
       ],
-      "purl": "pkg:cargo/serde_derive_internals@0.29.1",
+      "purl": "pkg:cargo/serde_derive_internals@0.30.0",
       "externalReferences": [
         {
           "type": "documentation",
@@ -1644,16 +1710,15 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.150",
-      "author": "Erick Tryzelaar <erick.tryzelaar@gmail.com>, David Tolnay <dtolnay@gmail.com>",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
       "name": "serde_json",
-      "version": "1.0.150",
+      "version": "1.0.157",
       "description": "A JSON serialization file format",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "e8014e44b4736ed0538adeecded0fce2a272f22dc9578a7eb6b2d9993c74cfb9"
+          "content": "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
         }
       ],
       "licenses": [
@@ -1661,7 +1726,7 @@
           "expression": "MIT OR Apache-2.0"
         }
       ],
-      "purl": "pkg:cargo/serde_json@1.0.150",
+      "purl": "pkg:cargo/serde_json@1.0.157",
       "externalReferences": [
         {
           "type": "documentation",
@@ -1755,6 +1820,37 @@
         }
       ],
       "purl": "pkg:cargo/syn@2.0.118",
+      "externalReferences": [
+        {
+          "type": "documentation",
+          "url": "https://docs.rs/syn"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/dtolnay/syn"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#syn@3.0.10",
+      "author": "David Tolnay <dtolnay@gmail.com>",
+      "name": "syn",
+      "version": "3.0.10",
+      "description": "Parser for Rust source code",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT OR Apache-2.0"
+        }
+      ],
+      "purl": "pkg:cargo/syn@3.0.10",
       "externalReferences": [
         {
           "type": "documentation",
@@ -2008,17 +2104,17 @@
   ],
   "dependencies": [
     {
-      "ref": "path+file:///home/daniel/repos/cc_abstemious#1.4.6",
+      "ref": "path+file:///home/daniel/repos/cc_abstemious#1.4.7",
       "dependsOn": [
-        "registry+https://github.com/rust-lang/crates.io-index#approx@0.5.1",
+        "registry+https://github.com/rust-lang/crates.io-index#approx@0.7.0",
         "registry+https://github.com/rust-lang/crates.io-index#csv@1.4.0",
-        "registry+https://github.com/rust-lang/crates.io-index#log@0.4.33",
+        "registry+https://github.com/rust-lang/crates.io-index#log@0.4.35",
         "registry+https://github.com/rust-lang/crates.io-index#nalgebra@0.35.0",
-        "registry+https://github.com/rust-lang/crates.io-index#rand@0.10.2",
+        "registry+https://github.com/rust-lang/crates.io-index#rand@0.10.5",
         "registry+https://github.com/rust-lang/crates.io-index#rayon@1.12.0",
-        "registry+https://github.com/rust-lang/crates.io-index#schemars@1.2.1",
-        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.150",
+        "registry+https://github.com/rust-lang/crates.io-index#schemars@1.2.3",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
         "registry+https://github.com/rust-lang/crates.io-index#simplelog@0.12.2"
       ]
     },
@@ -2026,6 +2122,12 @@
       "ref": "registry+https://github.com/rust-lang/crates.io-index#approx@0.5.1",
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#num-traits@0.2.19"
+      ]
+    },
+    {
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#approx@0.7.0",
+      "dependsOn": [
+        "registry+https://github.com/rust-lang/crates.io-index#paste@1.0.15"
       ]
     },
     {
@@ -2081,7 +2183,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#csv-core@0.1.13",
         "registry+https://github.com/rust-lang/crates.io-index#itoa@1.0.18",
         "registry+https://github.com/rust-lang/crates.io-index#ryu@1.0.23",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228"
+        "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.230"
       ]
     },
     {
@@ -2129,7 +2231,7 @@
       "dependsOn": []
     },
     {
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#log@0.4.33",
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#log@0.4.35",
       "dependsOn": []
     },
     {
@@ -2210,6 +2312,10 @@
       "dependsOn": []
     },
     {
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#paste@1.0.15",
+      "dependsOn": []
+    },
+    {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#powerfmt@0.2.0",
       "dependsOn": []
     },
@@ -2226,7 +2332,7 @@
       ]
     },
     {
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#rand@0.10.2",
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#rand@0.10.5",
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#chacha20@0.10.1",
         "registry+https://github.com/rust-lang/crates.io-index#getrandom@0.4.3",
@@ -2280,57 +2386,57 @@
       ]
     },
     {
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#schemars@1.2.1",
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#schemars@1.2.3",
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#dyn-clone@1.0.20",
         "registry+https://github.com/rust-lang/crates.io-index#ref-cast@1.0.25",
-        "registry+https://github.com/rust-lang/crates.io-index#schemars_derive@1.2.1",
-        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.150"
+        "registry+https://github.com/rust-lang/crates.io-index#schemars_derive@1.2.3",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157"
       ]
     },
     {
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#schemars_derive@1.2.1",
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#schemars_derive@1.2.3",
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.106",
         "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.46",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_derive_internals@0.29.1",
-        "registry+https://github.com/rust-lang/crates.io-index#syn@2.0.118"
+        "registry+https://github.com/rust-lang/crates.io-index#serde_derive_internals@0.30.0",
+        "registry+https://github.com/rust-lang/crates.io-index#syn@3.0.10"
       ]
     },
     {
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230",
       "dependsOn": [
-        "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.228"
+        "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.230",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.230"
       ]
     },
     {
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228",
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.230",
       "dependsOn": []
     },
     {
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.228",
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_derive@1.0.230",
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.106",
         "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.46",
-        "registry+https://github.com/rust-lang/crates.io-index#syn@2.0.118"
+        "registry+https://github.com/rust-lang/crates.io-index#syn@3.0.10"
       ]
     },
     {
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_derive_internals@0.29.1",
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_derive_internals@0.30.0",
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.106",
         "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.46",
-        "registry+https://github.com/rust-lang/crates.io-index#syn@2.0.118"
+        "registry+https://github.com/rust-lang/crates.io-index#syn@3.0.10"
       ]
     },
     {
-      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.150",
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.157",
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#itoa@1.0.18",
         "registry+https://github.com/rust-lang/crates.io-index#memchr@2.8.2",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.230",
         "registry+https://github.com/rust-lang/crates.io-index#zmij@1.0.21"
       ]
     },
@@ -2346,13 +2452,21 @@
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#simplelog@0.12.2",
       "dependsOn": [
-        "registry+https://github.com/rust-lang/crates.io-index#log@0.4.33",
+        "registry+https://github.com/rust-lang/crates.io-index#log@0.4.35",
         "registry+https://github.com/rust-lang/crates.io-index#termcolor@1.4.1",
         "registry+https://github.com/rust-lang/crates.io-index#time@0.3.53"
       ]
     },
     {
       "ref": "registry+https://github.com/rust-lang/crates.io-index#syn@2.0.118",
+      "dependsOn": [
+        "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.106",
+        "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.46",
+        "registry+https://github.com/rust-lang/crates.io-index#unicode-ident@1.0.24"
+      ]
+    },
+    {
+      "ref": "registry+https://github.com/rust-lang/crates.io-index#syn@3.0.10",
       "dependsOn": [
         "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.106",
         "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.46",
@@ -2382,7 +2496,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#num-conv@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#num_threads@0.1.7",
         "registry+https://github.com/rust-lang/crates.io-index#powerfmt@0.2.0",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.228",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.230",
         "registry+https://github.com/rust-lang/crates.io-index#time-core@0.1.9",
         "registry+https://github.com/rust-lang/crates.io-index#time-macros@0.2.31"
       ]
