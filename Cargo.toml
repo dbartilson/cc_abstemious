@@ -20,8 +20,10 @@ path = "src/tests/verification.rs"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
-[dependencies]
+[dev-dependencies]
 approx = "0.7.0"
+
+[dependencies]
 csv = "1.4.0"
 log = "0.4.35"
 nalgebra = "0.35.0"
