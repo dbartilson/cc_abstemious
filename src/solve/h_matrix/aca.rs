@@ -238,9 +238,9 @@ impl ACA {
         b.axpy(dot_product, &self.uv[0].u, beta);
         // now do the other vectors
         let c_one = Cplx::new(1.0, 0.0);
-        for k in 1..self.uv.len() {
-            let dot_product = alpha * self.uv[k].v.dot(x);
-            b.axpy(dot_product, &self.uv[k].u, c_one);
+        for uvi in self.uv.iter().take(self.uv.len()).skip(1) {
+            let dot_product = alpha * uvi.v.dot(x);
+            b.axpy(dot_product, &uvi.u, c_one);
         }
     }
     /// For testing/diagnostic, transform ACA representation to full (lossy)
@@ -266,8 +266,7 @@ impl ACA {
         let mut norm_f2_total = 0.0;
         for (i, uv) in self.uv.iter().enumerate() {
             norm_f2_total += uv.u.norm_squared() * uv.v.norm_squared();
-            for j in 0..i {
-                let uvj = &self.uv[j];
+            for uvj in self.uv.iter().take(i) {
                 norm_f2_total += 2.0 * uv.u.dot(&uvj.u).abs() * uv.v.dot(&uvj.v).abs();
             }
         }
@@ -283,8 +282,7 @@ impl ACA {
                 // add to total norm estimate
                 *norm_f2_total += norm_f2_k;
                 let n = self.uv.len();
-                for i in 0..n - 1 {
-                    let uvi = &self.uv[i];
+                for uvi in self.uv.iter().take(n - 1) {
                     *norm_f2_total += 2.0 * uvi.u.dot(&uv.u).abs() * uvi.v.dot(&uv.v).abs();
                 }
                 norm_f2_k
